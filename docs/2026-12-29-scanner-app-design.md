@@ -1,8 +1,8 @@
 # StarPort Scanner: design
 
-Date: 2026-12-29 · Status: **waiting for approval**
+Date: 2026-12-29 · Status: **approved by the user, 2026-12-29**
 
-Where this differs from `docs/handoff.md`, this wins. Items marked **(my call)** were not asked for: check them.
+Where this differs from `docs/handoff.md`, this wins. Items marked **(my call)** were proposed by Claude and approved with the design.
 
 ## Why
 
@@ -75,7 +75,7 @@ The first bad label on a job asks how that job replaces labels. The answer is ke
 
 - **Print it again:** it goes in a reprint request, with the same data and no new serial. The rewinder taps **Send**.
 - **Used the replacer roll:** the bad label is recorded and nothing is reprinted. The label that replaced it is not recorded.
-  **(my call, not answered yet)**
+  **(my call)**
 
 A label is never both. Marking needs a roll with one serial per label, so jobs such as GO2 get notes and Finish only.
 
